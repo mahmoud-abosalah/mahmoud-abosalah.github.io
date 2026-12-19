@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mahmoud AboSalah</title>
+<meta name="description" content="AI automation developer in Lebanon. I build AI agents that answer customers, take bookings and keep the owner in control.">
+<link rel="canonical" href="https://mahmoud-abosalah.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151717'/%3E%3Cpath d='M14 46V18l18 18 18-18v28' fill='none' stroke='%23fae0bf' stroke-width='7' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahmoud-abosalah.github.io/">
+<meta property="og:title" content="Mahmoud AboSalah, AI automation developer">
+<meta property="og:description" content="I build AI agents that answer customers, take bookings and keep the owner in control.">
+<meta property="og:image" content="https://mahmoud-abosalah.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Colours come from the portrait: the black door, the concrete wall, the lamp. Green is only for "confirmed". */
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Alexandria;src:url(fonts/alexandria-arabic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+:root{color-scheme:dark;--door:#151717;--wall:#d2cecb;--lamp:#fae0bf;--white:#fff;--soft:#b9b5b1;--line:#383b3c;--leaf:#1c6a44}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--door)}
+body{margin:0;background:var(--door);color:var(--white);font:400 16px/1.6 Alexandria,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:600;line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:16px;font-weight:600;line-height:1.35}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+.band{padding:clamp(56px,7vw,104px) max(5vw,20px)}
+.in{max-width:1180px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border:0;border-radius:10px;background:var(--lamp);color:var(--door);font:600 16px/1.3 Alexandria,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--white)}
+.btn.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.btn.ghost:hover{background:var(--white);color:var(--door)}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);min-height:min(100svh,820px)}
+.pic{position:relative;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 78%,var(--door))}
+.intro{display:flex;flex-direction:column;padding:26px max(5vw,20px) clamp(36px,5vw,64px) clamp(20px,4vw,60px)}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px;justify-content:flex-end}
+nav a{padding:10px 0;text-decoration:none;color:var(--soft)}
+nav a:hover{color:var(--white);text-decoration:underline}
+.say{margin-block:auto;padding-top:40px;max-width:600px}
+h1{font-size:clamp(38px,5.4vw,68px)}
+.lead{margin-top:22px;font-size:clamp(19px,2vw,24px);line-height:1.45;color:var(--lamp)}
+.say p+p{margin-top:16px;max-width:54ch;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+@media (max-width:640px){
+ .hero{display:flex;flex-direction:column;min-height:0}
+ .intro{display:contents}
+ nav{order:-1;justify-content:space-between;padding:10px 20px;gap:4px 16px}
+ .pic{height:min(112vw,480px)}
+ .pic::after{background:linear-gradient(180deg,transparent 70%,var(--door))}
+ .say{order:2;margin:0;padding:8px 20px 56px}
+}
+</style>
+<header class="hero">
+  <div class="pic"><img src="img/mahmoud-1122.jpg" srcset="img/mahmoud-720.jpg 720w, img/mahmoud-1122.jpg 1122w" sizes="(max-width:640px) 100vw, 46vw" width="1122" height="1402" alt="Mahmoud AboSalah smiling, in a black cap and a black jacket"></div>
+  <div class="intro">
+    <nav aria-label="Page sections"><a href="#agent">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <div class="say">
+      <h1>Mahmoud AboSalah</h1>
+      <p class="lead">I build AI agents that answer customers, take bookings and keep the owner in control.</p>
+      <p>AI automation developer in Lebanon. My WhatsApp agent for an optical store is live with real customers. I also run digital marketing and software at Crafts.lb.</p>
+      <div class="acts"><a class="btn" href="#agent">Try the booking agent</a><a class="btn ghost" href="https://wa.me/96171165812?text=Hi%20Mahmoud%2C%20I%20saw%20your%20website." target="_blank" rel="noopener">WhatsApp me</a><a class="btn ghost" id="cv" href="Mahmoud-AboSalah-CV.pdf" download>Download CV</a></div>
+    </div>
+  </div>
+</header>
+
+<style>
+#agent{background:var(--wall);color:var(--door)}
+#agent :focus-visible,#report :focus-visible{outline-color:var(--door)}
+.top p{margin-top:16px;max-width:62ch}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 24px}
+.tabs button{min-height:46px;padding:9px 18px;border:1px solid #8f8a87;border-radius:10px;background:none;color:inherit;font:500 15px/1.3 Alexandria,sans-serif;cursor:pointer}
+.tabs button:hover{border-color:var(--door)}
+.tabs [aria-pressed=true]{background:var(--door);border-color:var(--door);color:var(--white)}
+.demo{display:grid;grid-template-columns:minmax(0,372px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.phone{padding:10px;border-radius:44px;background:linear-gradient(150deg,#3a3d3e,#151717 22% 80%,#2c2f30)}
+.screen{display:flex;flex-direction:column;height:520px;border-radius:34px;overflow:hidden;background:#efedeb}
+.who{display:flex;align-items:center;gap:12px;padding:18px 20px 14px;background:var(--white);line-height:1.3}
+.who svg{flex:none;width:40px;height:40px}
+.who small{display:block;font-size:13px;color:#5b5856}
+#log{flex:1;display:flex;flex-direction:column;gap:8px;padding:18px 14px;overflow-y:auto;font-size:15px;line-height:1.5}
+#log p{max-width:84%;padding:10px 14px;border-radius:18px;overflow-wrap:break-word}
+#log .c{align-self:flex-end;background:var(--door);color:var(--white);border-bottom-right-radius:5px}
+#log .a{align-self:flex-start;background:var(--white);border-bottom-left-radius:5px}
+#log [dir=rtl]{line-height:1.75}
+#log .dots{display:flex;gap:5px;padding:16px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#8f8a87;animation:blink 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes blink{50%{opacity:.25}}
+.gloss{margin-top:14px;font-size:14px;max-width:44ch}
+.back{display:grid;gap:36px}
+.sheet{margin-top:14px;border-radius:10px;overflow:hidden;background:var(--white)}
+.tabname{padding:10px 16px;background:var(--leaf);color:var(--white);font-size:14px;font-weight:500}
+.cells{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cells div{padding:12px 16px;border-right:1px solid #dedbd8}
+.cells div:last-child{border:0}
+.cells dt{font-size:13px;color:#5b5856}
+.cells dd{margin-top:2px;font-weight:500}
+.cells .ok{color:var(--leaf)}
+.do{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:14px 16px;border-top:1px solid #dedbd8}
+.do .btn{background:var(--door);color:var(--white)}
+.do .btn:hover{background:var(--leaf)}
+#steps{list-style:none;margin-top:8px}
+#steps li{display:grid;grid-template-columns:22px 1fr;gap:12px;padding:12px 0;border-top:1px solid #a9a4a0}
+#steps li:first-child{border:0}
+#steps svg{width:22px;height:22px;margin-top:2px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,40px);margin-top:clamp(48px,6vw,80px);padding-top:28px;border-top:2px solid var(--door);list-style:none}
+.facts b{display:block;margin-bottom:6px;font-size:clamp(19px,1.9vw,23px);font-weight:600;line-height:1.2;letter-spacing:-.01em}
+.made{margin-top:32px}
+@media (max-width:860px){.demo{grid-template-columns:1fr}.phone{width:100%;max-width:400px}.screen{height:500px}.facts{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{padding:9px 10px;font-size:14px}.cells{grid-template-columns:1fr 1fr}.cells div:nth-child(2){border-right:0}.cells div:nth-child(-n+2){border-bottom:1px solid #dedbd8}}
+</style>
+<main>
+<section class="band" id="agent"><div class="in">
+  <div class="top">
+    <h2>Try the booking agent</h2>
+    <p>This is a simulation of the agent I built for an optical store in Lebanon. Pick a message, then play the owner. The customers here are invented. The real agent runs on WhatsApp.</p>
+  </div>
+  <div class="tabs" role="group" aria-label="Choose a customer message"></div>
+  <div class="demo">
+    <div>
+      <div class="phone"><div class="screen">
+        <div class="who"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#151717"/><g fill="none" stroke="#fae0bf" stroke-width="2"><circle cx="13" cy="21" r="5.5"/><circle cx="27" cy="21" r="5.5"/><path d="M18.5 20q1.500-1.500 3 0M7.500 19.500 6 17M32.500 19.500 34 17"/></g></svg><div><b>Optical store</b><small>Answered by the AI agent</small></div></div>
+        <div id="log" role="log" aria-live="polite" tabindex="0" aria-label="Chat between the customer and the agent"></div>
+      </div></div>
+      <p class="gloss" id="gloss"></p>
+    </div>
+    <div class="back">
+      <div><h3>What the owner sees</h3><div class="sheet" id="sheet"></div></div>
+      <div><h3>What the agent does</h3><ol id="steps"></ol></div>
+    </div>
+  </div>
+  <ul class="facts">
+    <li><b>Live with customers</b>It answers the store's real customers on WhatsApp.</li>
+    <li><b>Within 2 minutes</b>The customer gets the confirmation after the owner approves.</li>
+    <li><b>Meta review passed</b>I completed the business verification and the app review.</li>
+    <li><b>No code for the owner</b>Answers change from a Google Sheet.</li>
+  </ul>
+  <p class="made">Built with n8n, WhatsApp Cloud API, OpenAI and Google Sheets.</p>
+</div></section>
+
+<style>
+#report{background:var(--white);color:var(--door)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:center}
+.two p{margin-top:16px;max-width:52ch}
+.state{display:inline-block;margin-top:20px;padding:5px 12px;border-radius:6px;background:var(--wall);font-size:14px;font-weight:500}
+.chart{padding:clamp(20px,3vw,32px);border-radius:14px;background:var(--door);color:var(--white)}
+.chart h3{margin-bottom:22px}
+.row{margin-top:20px}
+.row b{display:block;margin-bottom:8px;font-weight:500}
+.bar{display:grid;grid-template-columns:84px minmax(0,1fr) 52px;align-items:center;gap:12px;font-size:14px;color:var(--soft);line-height:2}
+.bar i{display:block;height:14px;border-radius:3px;background:#6d6a68}
+.bar.now{color:var(--white)}.bar.now i{background:var(--lamp)}
+.alerts{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);list-style:none}
+.alerts li+li{margin-top:8px}
+.chart small{display:block;margin-top:18px;font-size:13px;color:var(--soft)}
+@media (max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="report"><div class="in two">
+  <div>
+    <h2>A morning report that catches costly ads</h2>
+    <span class="state">In progress</span>
+    <p>Every morning, the workflow reads the last 7 days of Meta Ads and compares yesterday with the days before. Then it sends the problems to Slack.</p>
+    <p>Code does the math and the AI only writes the text, so the numbers stay right.</p>
+    <p>I also built a ticket booking system in C with a university team, and mobile apps in Flutter.</p>
+  </div>
+  <div class="chart">
+    <h3>Cost per result</h3>
+    <div id="bars"></div>
+    <ul class="alerts"><li>Campaign B: cost per result up 88% against the average.</li><li>Campaign B: click rate dropped to 0.6%. The average is 1.2%.</li></ul>
+    <small>Sample data from a test run.</small>
+  </div>
+</div></section>
+
+<style>
+.ledger{margin-top:36px;border-top:2px solid var(--white)}
+.ledger article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:6px clamp(20px,4vw,56px);padding:24px 0;border-bottom:1px solid var(--line)}
+.ledger h3{font-size:19px}
+.ledger p{color:var(--soft)}
+.ledger .when{color:var(--lamp)}
+.proof{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:clamp(36px,4vw,56px)}
+.proof button{display:block;padding:clamp(6px,1vw,12px);border:0;border-radius:6px;background:#fcfcfc;cursor:zoom-in}
+.proof img,dialog img{display:block;width:100%;height:auto}
+.proof h3{margin-top:6px;font-size:clamp(21px,2.2vw,27px);letter-spacing:-.01em}
+.proof p{color:var(--soft)}.proof .when{color:var(--lamp)}.proof h3~p{margin-top:12px}
+dialog{width:min(1180px,94vw);max-height:94dvh;padding:14px;border:0;border-radius:10px;background:#fcfcfc;color:var(--door)}
+dialog::backdrop{background:rgb(0 0 0/.8)}
+dialog div{overflow:auto;max-height:calc(94dvh - 96px)}dialog img{min-width:760px}
+dialog .btn{margin-top:12px;background:var(--door);color:var(--white)}dialog .btn:hover{background:#3a3d3e}
+#skills{margin-top:clamp(64px,8vw,112px)}
+.kit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px clamp(20px,3vw,40px);margin-top:36px}
+.kit ul{margin-top:12px;list-style:none;color:var(--soft);line-height:1.95}
+@media (max-width:860px){.kit{grid-template-columns:1fr 1fr}.ledger article,.proof{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience"><div class="in">
+  <h2>Experience and education</h2>
+  <div class="ledger">
+    <article><p class="when">October 2026 to now</p><h3>Freelance AI automation developer</h3><p>Built the WhatsApp agent for the optical store: its answers, its booking and order flows, and its safety rules.</p></article>
+    <article><p class="when">2024 to now</p><h3>Digital marketing and software, Crafts.lb</h3><p>Run social media and paid ads for a home improvement and architecture company, and manage its software and systems.</p></article>
+    <article><p class="when">Enrolled</p><h3>Bachelor of Engineering, Computer Engineering</h3><p>Beirut Arab University</p></article>
+  </div>
+  <div class="proof">
+    <button id="open" type="button" aria-label="Enlarge the certificate"><img src="img/certificate.jpg" width="1300" height="896" loading="lazy" alt="Google certificate in the fundamentals of digital marketing, written in Arabic, for Mahmoud AboSalah, dated 03/01/2023"></button>
+    <div><p class="when">Certificate, 2023</p><h3>Fundamentals of Digital Marketing</h3><p>From Google, endorsed by IAB Europe and The Open University. I finished every module and passed the exam.</p><p>The certificate is in Arabic. Its ID is 3ZU&nbsp;RLF&nbsp;TAB.</p></div>
+  </div>
+  <dialog id="big" aria-label="Google certificate"><div><img src="img/certificate.jpg" width="1300" height="896" loading="lazy" alt="Google certificate, enlarged"></div><button class="btn" type="button">Close</button></dialog>
+  <div id="skills">
+    <h2>Skills</h2>
+    <div class="kit">
+      <div><h3>Automation and AI</h3><ul><li>n8n</li><li>AI agents</li><li>Prompt engineering</li><li>AI coding with Claude</li></ul></div>
+      <div><h3>Integrations</h3><ul><li>REST APIs</li><li>Webhooks</li><li>WhatsApp Cloud API</li><li>Google Sheets</li></ul></div>
+      <div><h3>Marketing</h3><ul><li>Social media</li><li>Paid ads</li></ul></div>
+      <div><h3>Code and hardware</h3><ul><li>JavaScript, Python, HTML</li><li>C and C++</li><li>Flutter</li><li>Arduino</li></ul></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<style>
+#contact{background:var(--lamp);color:var(--door);padding-bottom:28px}
+#contact :focus-visible{outline-color:var(--door)}
+#contact p{margin-top:16px;max-width:52ch}
+.ways{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:36px clamp(24px,5vw,72px);margin-top:36px;padding-top:28px;border-top:2px solid var(--door)}
+.ways a:not(.btn){display:block;margin:6px 0 18px;font-size:clamp(19px,2.5vw,31px);font-weight:600;line-height:1.3;letter-spacing:-.015em;overflow-wrap:anywhere}
+.ways .btn{background:var(--door);color:var(--white)}
+.ways .btn:hover{background:#3a3d3e}
+@media (max-width:760px){.ways{grid-template-columns:1fr}}
+#contact .end{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;max-width:none;margin-top:clamp(56px,7vw,96px);font-size:14px}
+.end a{padding:12px 0;font-size:16px;font-weight:600}
+</style>
+<footer class="band" id="contact"><div class="in">
+  <h2>Write to me</h2>
+  <p>I am open to remote work in AI automation. You can write in English or Arabic.</p>
+  <div class="ways">
+    <div><h3>Email</h3><a href="mailto:mahmoudabosalah95@gmail.com">mahmoudabosalah95@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button></div>
+    <div><h3>WhatsApp</h3><a href="https://wa.me/96171165812?text=Hi%20Mahmoud%2C%20I%20saw%20your%20website." target="_blank" rel="noopener">+961 71 165 812</a><a class="btn" href="https://wa.me/96171165812?text=Hi%20Mahmoud%2C%20I%20saw%20your%20website." target="_blank" rel="noopener">Open WhatsApp</a></div>
+  </div>
+  <p class="end"><span>Mahmoud AboSalah, Lebanon, 2026</span><a href="https://github.com/mahmoud-abosalah" target="_blank" rel="noopener">GitHub</a></p>
+</div></footer>
+
+<script>
+{
+const $=(s)=>document.querySelector(s);
+const tick='<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="11" fill="#151717"/><path d="m6.500 11.500 3 3 6-6.500" fill="none" stroke="#fff" stroke-width="2"/></svg>';
+// Each flow: the chat (c = customer, a = agent), what the agent does, and the row the owner sees.
+const flows=[
+ {tab:'Book an eye exam',
+  chat:[['c','Hi, can I book an eye exam this Saturday?'],['a','Welcome! Of course. What is your full name, and what time suits you on Saturday?'],['c','Karim Haddad, 4 PM'],['a','Thank you, Karim. I noted an eye exam for Saturday at 4 PM. The team will confirm it shortly.']],
+  steps:['Asks for the name and the time in one message','Checks that Saturday at 4 PM is inside the opening hours','Saves the request, and never says it is confirmed yet'],
+  sheet:['Bookings',[['Name','Karim Haddad'],['Day and time','Saturday, 4 PM'],['Reason','Eye exam'],['Status','Requested']]],
+  act:{label:'Confirm booking',status:'Confirmed',done:'Confirmation sent on WhatsApp.',step:'Sends the confirmation after the owner approves',chat:[['a','Karim, your eye exam is confirmed for Saturday at 4 PM. See you then!']]}},
+ {tab:'Order contact lenses',
+  chat:[['c','Hello, I need my monthly lenses again. Minus 2.50 in both eyes.'],['a','Thank you, I recorded your order. We will check if the lenses are available and get back to you.']],
+  steps:['Takes the order details','Does not promise stock, because only the owner knows it'],
+  sheet:['Lens orders',[['Customer','Maya Khoury'],['Lens','Monthly, -2.50'],['Availability','Not checked'],['Status','Pending']]],
+  act:{label:'Mark as available',status:'Customer confirmed',cell:['Availability','Available'],done:'The owner gets the order details on WhatsApp.',step:'Asks the customer to confirm, then alerts the owner',chat:[['a','Good news, your lenses are available. Would you like to confirm the order?'],['c','Yes please'],['a','Your order is confirmed. The team will write to you about payment and delivery.']]}},
+ {tab:'Ask a price in Arabic',
+  chat:[['c','مرحبا، قديش سعر العدسات يلي للقريب والبعيد؟'],['a','أهلا وسهلا! السعر بيختلف حسب درجة النظر والمقاسات ونوع شغلك. بعد الفحص منعطيك الخيارات المناسبة مع سعر كل خيار. بتحب نحجزلك موعد؟']],
+  gloss:'In English: the customer asks for the price of lenses for near and far. The agent explains that it depends on the exam, and offers an appointment.',
+  steps:['Answers in the same language as the customer','Finds no approved price for these lenses, so it gives none','Explains why, and offers an exam'],
+  sheet:['Knowledge',[['Question','Lenses for near and far'],['Approved price','None'],['Answer','Explain, offer exam'],['Edited by','Owner']]],
+  note:'Nothing to approve. The owner can change this answer here at any time.'},
+ {tab:'Report a painful eye',
+  chat:[['c','My eye is red and it really hurts. I wear contact lenses.'],['a','Please take your lenses out now, and see an eye doctor or an emergency department today. I am telling our team too.']],
+  steps:['Recognizes an urgent sign','Gives no diagnosis and no normal appointment','Passes the chat to a person'],
+  sheet:['Needs a person',[['Customer','Rami Saad'],['Reason','Eye pain, lenses'],['Priority','Urgent'],['Status','With the team']]],
+  note:'The team continues in the same chat.'}
+];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let run=0;
+const wait=(ms)=>new Promise((r)=>setTimeout(r,calm?0:ms));
+const say=([who,text])=>{const p=document.createElement('p');p.className=who;p.textContent=text;if(/[\u0600-\u06ff]/.test(text)){p.dir='rtl';p.lang='ar'}$('#log').append(p);$('#log').scrollTop=1e6};
+const step=(t)=>$('#steps').insertAdjacentHTML('beforeend',`<li>${tick}<span>${t}</span></li>`);
+async function talk(lines,id){
+ for(const line of lines){
+  if(line[0]==='a'){const d=document.createElement('p');d.className='a dots';d.innerHTML='<i></i><i></i><i></i>';$('#log').append(d);$('#log').scrollTop=1e6;await wait(900);d.remove()}else await wait(450);
+  if(id!==run)return false;
+  say(line);
+ }
+ return true;
+}
+function sheet(f,status,cell){
+ const [name,cells]=f.sheet;
+ $('#sheet').innerHTML=`<div class="tabname">${name}</div><dl class="cells">${cells.map(([k,v],i)=>{const on=status&&(i===3||k===cell?.[0]);return `<div><dt>${k}</dt><dd${on?' class="ok"':''}>${on?(i===3?status:cell[1]):v}</dd></div>`}).join('')}</dl><div class="do"></div>`;
+}
+function owner(f){
+ sheet(f);const box=$('.do');
+ if(!f.act){box.textContent=f.note;return}
+ box.innerHTML=`<button class="btn" id="act" type="button">${f.act.label}</button><span>Your turn: you are the owner.</span>`;
+ $('#act').onclick=async()=>{const id=run;sheet(f,f.act.status,f.act.cell);$('.do').textContent=f.act.done;if(await talk(f.act.chat,id))step(f.act.step)};
+}
+async function show(i,live){
+ const f=flows[i],id=++run;
+ document.querySelectorAll('.tabs button').forEach((b,n)=>b.setAttribute('aria-pressed',n===i));
+ $('#log').textContent='';$('#steps').textContent='';$('#gloss').textContent=f.gloss||'';
+ if(live){sheet(f);$('.do').textContent='The agent is answering.';if(!await talk(f.chat,id))return}else f.chat.forEach(say);
+ f.steps.forEach(step);owner(f);
+}
+$('.tabs').innerHTML=flows.map((f)=>`<button type="button">${f.tab}</button>`).join('');
+document.querySelectorAll('.tabs button').forEach((b,i)=>b.onclick=()=>show(i,true));
+show(0);
+
+$('#bars').innerHTML=[['Campaign A',1.49,1.43],['Campaign B',2.11,3.95]].map(([n,avg,now])=>`<div class="row"><b>${n}</b><div class="bar"><span>Average</span><i style="width:${avg/3.95*100}%"></i><span>$${avg}</span></div><div class="bar now"><span>Yesterday</span><i style="width:${now/3.95*100}%"></i><span>$${now}</span></div></div>`).join('');
+
+$('#open').onclick=()=>{$('#big').showModal();const d=$('#big div');d.scrollLeft=(d.scrollWidth-d.clientWidth)/2};
+$('#big').onclick=(e)=>{if(e.target===e.currentTarget||e.target.matches('button'))$('#big').close()};
+
+$('#copy').onclick=async(e)=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('mahmoudabosalah95@gmail.com');b.textContent='Copied'}catch{b.textContent='Select and copy it'}setTimeout(()=>b.textContent='Copy email',2500)};
+}
+</script>
+</body>
+</html>
